@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f7fb" />
+  <title>CampusOS — School ERP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/enhancements.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="CampusOS dashboard">
+        <span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M4 13.5 16 5l12 8.5v13H4z"/><path d="M11 26V16h10v10M8 12h16"/><path d="m12 11 4-2 4 2"/></svg></span>
+        <span class="brand-copy"><b>Campus<span>OS</span></b><small>SCHOOL MANAGEMENT</small></span>
+      </a>
+      <div class="school-switch"><span class="school-avatar">R</span><span><b>Riverdale Public School</b><small>CBSE · New Delhi</small></span><span class="chevron">⌄</span></div>
+      <div class="nav-scroll">
+        <div class="nav-label">OVERVIEW</div>
+        <nav id="primaryNav"></nav>
+        <div class="nav-label">SCHOOL OPERATIONS</div>
+        <nav id="operationsNav"></nav>
+        <div class="nav-label">INSIGHTS &amp; ADMIN</div>
+        <nav id="adminNav"></nav>
+        <div class="nav-label">PORTALS</div>
+        <nav id="portalNav"></nav>
+      </div>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">✦</span><b>Need a hand?</b><small>Visit the help center for setup guides.</small><button id="helpBtn">Open help center <span>↗</span></button></div><div class="user-card"><span class="avatar avatar-indigo">AM</span><span><b>Arjun Mehta</b><small>School Administrator</small></span><button class="more-btn" aria-label="Profile menu">···</button></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><div class="breadcrumbs"><span>Riverdale Public School</span><i>/</i><b id="crumbPage">Dashboard</b></div><div class="top-actions"><label class="role-switch"><span>Viewing as</span><select id="roleSelect" aria-label="Select role"><option>Administrator</option><option>Teacher</option><option>Student</option><option>Parent</option><option>Accountant</option><option>Library Staff</option><option>Transport Staff</option></select></label><button class="icon-button" title="Search" id="searchBtn"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.7"/><path d="m16 16 4.5 4.5"/></svg></button><button class="icon-button notification-btn" title="Notifications" id="notificationBtn"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i></i></button><span class="avatar avatar-indigo top-avatar">AM</span></div></header>
+      <section class="content" id="appContent"></section>
+    </main>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-layer" id="modalLayer" hidden><div class="modal-backdrop" data-close="true"></div><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><header><div><p class="eyebrow" id="modalEyebrow">SCHOOL WORKSPACE</p><h2 id="modalTitle">New record</h2></div><button class="modal-close" id="modalClose" aria-label="Close">×</button></header><form id="recordForm"><div class="form-grid" id="formFields"></div><footer><button type="button" class="btn btn-quiet" id="cancelModal">Cancel</button><button class="btn btn-primary" type="submit" id="submitRecord">Save record <span>→</span></button></footer></form></section></div>
+  <script src="app.js"></script>
+  <script src="live-demo.js"></script>
+  <script src="teams-ui.js"></script>
+  <script src="/enhancements.js"></script>
+</body>
+</html>

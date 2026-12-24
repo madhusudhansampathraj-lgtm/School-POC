@@ -1,0 +1,13 @@
+{
+  "name": "campusos-school-erp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
